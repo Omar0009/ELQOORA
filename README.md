@@ -79,9 +79,6 @@ python manage.py runserver
 | `http://localhost:8000/admin/` | Django Admin |
 | `http://localhost:8000/admin/dashboard/` | **ELQOORA Dashboard** |
 
-## 🔐 Default Admin
-- **Username:** `admin`
-- **Password:** `admin123`
 
 ---
 
